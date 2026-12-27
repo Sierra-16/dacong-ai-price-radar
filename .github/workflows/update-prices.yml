@@ -1,0 +1,37 @@
+name: Daily AI Price Radar Update
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC (10:00 Beijing Time)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch live prices from DaCong Compare
+        run: python scripts/update_readme.py
+
+      - name: Commit updated price snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/latest-prices.json
+          if git diff --cached --quiet; then
+            echo "No price changes to commit."
+          else
+            git commit -m "chore(prices): update daily AI price radar snapshot"
+            git push
+          fi
