@@ -25,34 +25,34 @@
 ---
 
 <!-- LIVE_PRICES_START -->
-## 📊 每日实时行情快照（更新于 `2026-12-27 11:46 UTC`）
+## 📊 每日实时行情快照（更新于 `2026-12-28 09:17 UTC`）
 
-> 当前线上共聚合 **12,035** 条在售报价 · **328** 家活跃渠道 · **10** 家 API 中转站 · **80** 个标准比价套餐。（所有最低价均按统一合规口径计算，已剔除高风险与 ¥0.02 引流价）
+> 当前线上共聚合 **14,354** 条在售报价 · **331** 家活跃渠道 · **11** 家 API 中转站 · **82** 个标准比价套餐。（所有最低价均按统一合规口径计算，已剔除高风险与 ¥0.02 引流价）
 
 ### 1. 热门 AI 订阅实时比价（ChatGPT / Claude / Gemini / Grok / Cursor）
 
 | 套餐名称 | 合规最低价 | 市场中位价 | 官价参考 | 在售报价数 | 实时详情 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| **ChatGPT Plus｜代充** | **¥82.50** | ¥126.00 | ¥145.00 | 612 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-plus) |
-| **ChatGPT Plus｜成品号** | **¥26.42** | ¥72.75 | ¥145.00 | 254 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-plus-account) |
-| **ChatGPT Business (Team)｜团队车位与母号** | **¥48.00** | ¥208.50 | ¥180.00 | 45 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-team) |
-| **ChatGPT Pro 200 (20x)｜代充** | **¥960.00** | ¥1100.00 | ¥1450.00 | 335 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-pro) |
-| **ChatGPT Go｜代充与卡密** | **¥15.20** | ¥34.98 | ¥36.00 | 14 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-go) |
-| **Claude Pro｜代充** | **¥135.00** | ¥156.20 | ¥145.00 | 81 条 | [查看全部渠道 →](https://sierra666com.com/product/claude-pro) |
-| **Claude Pro｜成品号** | **¥146.00** | ¥320.00 | ¥145.00 | 171 条 | [查看全部渠道 →](https://sierra666com.com/product/claude-pro-account) |
-| **Claude Max (5x/20x)｜代充** | **¥720.00** | ¥1021.25 | ¥725.00 | 116 条 | [查看全部渠道 →](https://sierra666com.com/product/claude-max) |
-| **Gemini Pro (2TB)｜代充** | **¥95.00** | ¥132.00 | ¥145.00 | 156 条 | [查看全部渠道 →](https://sierra666com.com/product/gemini-pro) |
-| **Gemini Ultra (5x/20x)｜成品号** | **¥370.00** | ¥925.00 | ¥1810.00 | 75 条 | [查看全部渠道 →](https://sierra666com.com/product/gemini-ultra-account) |
-| **Gemini 学生认证 (1年 Pro)** | **¥50.60** | ¥73.00 | ¥145.00 | 41 条 | [查看全部渠道 →](https://sierra666com.com/product/gemini-student) |
-| **SuperGrok / Grok Plus｜代充与成品号** | **¥33.95** | ¥108.77 | ¥218.00 | 236 条 | [查看全部渠道 →](https://sierra666com.com/product/supergrok) |
-| **Cursor Pro｜代充与成品号** | **¥72.80** | ¥178.00 | ¥145.00 | 21 条 | [查看全部渠道 →](https://sierra666com.com/product/cursor-pro) |
-| **Perplexity Pro AI 搜索** | **¥152.89** | ¥350.00 | ¥145.00 | 6 条 | [查看全部渠道 →](https://sierra666com.com/product/perplexity-pro) |
-| **Suno AI 音乐会员** | **¥30.00** | ¥124.00 | ¥72.50 | 11 条 | [查看全部渠道 →](https://sierra666com.com/product/suno-pro) |
-| **GitHub 账号 / Copilot 学生包** | **¥74.62** | ¥650.00 | ¥72.50 | 42 条 | [查看全部渠道 →](https://sierra666com.com/product/github-copilot) |
-| **Windsurf / Kiro｜AI IDE 账号与代充** | **¥104.50** | ¥205.63 | ¥109.00 | 44 条 | [查看全部渠道 →](https://sierra666com.com/product/windsurf-pro) |
-| **OpenAI Codex｜Free 成品号** | **¥0.45** | ¥1.25 | - | 71 条 | [查看全部渠道 →](https://sierra666com.com/product/codex-free) |
-| **TikTok / Instagram / Discord 社媒账号** | **¥29.14** | ¥128.04 | ¥15.00 | 871 条 | [查看全部渠道 →](https://sierra666com.com/product/social-accounts) |
-| **OpenAI Codex｜编程额度与卡密** | **¥65.90** | ¥165.75 | ¥145.00 | 746 条 | [查看全部渠道 →](https://sierra666com.com/product/openai-codex) |
+| **ChatGPT Plus｜代充** | **¥73.20** | ¥127.15 | ¥145.00 | 929 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-plus) |
+| **ChatGPT Plus｜成品号** | **¥26.26** | ¥77.50 | ¥145.00 | 547 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-plus-account) |
+| **ChatGPT Business (Team)｜团队车位与母号** | **¥41.67** | ¥149.99 | ¥180.00 | 260 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-team) |
+| **ChatGPT Pro 200 (20x)｜代充** | **¥429.00** | ¥1161.50 | ¥1450.00 | 611 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-pro) |
+| **ChatGPT Go｜代充与卡密** | **¥15.20** | ¥37.50 | ¥36.00 | 227 条 | [查看全部渠道 →](https://sierra666com.com/product/chatgpt-go) |
+| **Claude Pro｜代充** | **¥135.00** | ¥158.00 | ¥145.00 | 94 条 | [查看全部渠道 →](https://sierra666com.com/product/claude-pro) |
+| **Claude Pro｜成品号** | **¥110.00** | ¥321.50 | ¥145.00 | 205 条 | [查看全部渠道 →](https://sierra666com.com/product/claude-pro-account) |
+| **Claude Max (5x/20x)｜代充** | **¥720.00** | ¥987.50 | ¥725.00 | 118 条 | [查看全部渠道 →](https://sierra666com.com/product/claude-max) |
+| **Gemini Pro (2TB)｜代充** | **¥98.00** | ¥122.50 | ¥145.00 | 295 条 | [查看全部渠道 →](https://sierra666com.com/product/gemini-pro) |
+| **Gemini Ultra (5x/20x)｜成品号** | **¥291.20** | ¥815.05 | ¥1810.00 | 61 条 | [查看全部渠道 →](https://sierra666com.com/product/gemini-ultra-account) |
+| **Gemini 学生认证 (1年 Pro)** | **¥50.00** | ¥73.39 | ¥145.00 | 50 条 | [查看全部渠道 →](https://sierra666com.com/product/gemini-student) |
+| **SuperGrok / Grok Plus｜代充与成品号** | **¥75.90** | ¥598.20 | ¥218.00 | 358 条 | [查看全部渠道 →](https://sierra666com.com/product/supergrok) |
+| **Cursor Pro｜代充与成品号** | **¥72.80** | ¥168.00 | ¥145.00 | 24 条 | [查看全部渠道 →](https://sierra666com.com/product/cursor-pro) |
+| **Perplexity Pro AI 搜索** | **¥152.89** | ¥300.00 | ¥145.00 | 7 条 | [查看全部渠道 →](https://sierra666com.com/product/perplexity-pro) |
+| **Telegram Premium 大会员** | **¥595.00** | ¥700.25 | ¥88.00 | 12 条 | [查看全部渠道 →](https://sierra666com.com/product/telegram-premium) |
+| **Suno AI 音乐会员** | **¥30.00** | ¥124.00 | ¥72.50 | 12 条 | [查看全部渠道 →](https://sierra666com.com/product/suno-pro) |
+| **GitHub 账号 / Copilot 学生包** | **¥123.75** | ¥695.00 | ¥72.50 | 66 条 | [查看全部渠道 →](https://sierra666com.com/product/github-copilot) |
+| **Windsurf / Kiro｜AI IDE 账号与代充** | **¥100.00** | ¥198.90 | ¥109.00 | 58 条 | [查看全部渠道 →](https://sierra666com.com/product/windsurf-pro) |
+| **OpenAI Codex｜Free 成品号** | **¥0.38** | ¥1.18 | - | 78 条 | [查看全部渠道 →](https://sierra666com.com/product/codex-free) |
+| **TikTok / Instagram / Discord 社媒账号** | **¥29.14** | ¥127.57 | ¥15.00 | 887 条 | [查看全部渠道 →](https://sierra666com.com/product/social-accounts) |
 
 ### 2. AI API 中转站旗舰模型真实折数参考（元 / 百万 Token）
 
@@ -64,13 +64,13 @@
 | **Top API** | Claude Sonnet 5.6 (`claude-sonnet-5-5`) | 1元=$1.0 · CC kiro | **¥0.0200** | ¥0.10 | 未知 | **< 0.1 折** |
 | **Top API** | GPT-6.2 Sol (`gpt-6.2-sol`) | 1元=$1.0 · Codex福利【不降智】 | **¥0.0200** | ¥0.10 | 未知 | **< 0.1 折** |
 | **Top API** | Claude Sonnet 4.6 (`claude-sonnet-4-6`) | 1元=$1.0 · CC kiro | **¥0.0300** | ¥0.15 | 未知 | **< 0.1 折** |
-| **Top API** | Claude Opus 5.6 (`claude-opus-5-6`) | 1元=$1.0 · CC kiro | **¥0.0400** | ¥0.20 | 未知 | **< 0.1 折** |
+| **Top API** | Claude Opus 5.6 (`claude-opus-5-5`) | 1元=$1.0 · CC kiro | **¥0.0400** | ¥0.20 | 未知 | **< 0.1 折** |
 | **Top API** | Claude Opus 4.6 (`claude-opus-4-6`) | 1元=$1.0 · CC kiro | **¥0.0500** | ¥0.25 | 未知 | **< 0.1 折** |
 | **Top API** | GPT-6.3 Astra (`gpt-6.3-astra`) | 1元=$1.0 · Codex福利【不降智】 | **¥0.0800** | ¥0.40 | 未知 | **< 0.1 折** |
 | **北洛API** | GPT-6.2 Sol (`gpt-6.2-sol`) | 1元=$1.0 · 全模型不降智-价格战 | **¥0.0580** | ¥0.29 | ¥0.0029 | **< 0.1 折** |
 | **北洛API** | GPT-6 Luna (`gpt-6-luna`) | 1元=$1.0 · GPT【特惠组】速度优质/质量优质 （… | **¥0.0039** | ¥0.0195 | ¥0.0004 | **< 0.1 折** |
 | **api.98742xx.online** | Claude Haiku 4.5 (`claude-haiku-4-5`) | 1元=$1.0 · 正价Kiro 0.5 | **¥0.0500** | ¥0.25 | 未知 | **< 0.1 折** |
-| **Top API** | Gemini 4 Hydrogen (`gemini-4-hydrogen-medium`) | 1元=$1.0 · Gemini特惠 | **¥0.0750** | ¥0.38 | 未知 | **< 0.1 折** |
+| **Top API** | Gemini 4 Hydrogen (`gemini-4-hydrogen-low`) | 1元=$1.0 · Gemini特惠 | **¥0.0750** | ¥0.38 | 未知 | **< 0.1 折** |
 | **Top API** | Gemini Helium (`gemini-4-helium`) | 1元=$1.0 · Gemini特惠 | **¥0.0750** | ¥0.38 | 未知 | **< 0.1 折** |
 | **api.98742xx.online** | Claude Sonnet 5.6 (`claude-sonnet-5-6`) | 1元=$1.0 · 正价Kiro 0.5 | **¥0.10** | ¥0.50 | 未知 | **< 0.1 折** |
 
