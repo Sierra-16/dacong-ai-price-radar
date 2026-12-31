@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T08:56:55Z",
+  "updated_at": "2026-12-31T08:55:08Z",
   "source": "https://sierra666com.com",
   "counts": {
-    "in_stock_offers": 14963,
-    "active_channels": 334,
+    "in_stock_offers": 15244,
+    "active_channels": 336,
     "transit_stations": 11,
     "products_with_offers": 82
   },
@@ -15,9 +15,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/chatgpt-go",
       "official_price_cny": 36.0,
-      "comparable_lowest_cny": 15.18,
-      "median_cny": 37.04,
-      "in_stock_count": 247
+      "comparable_lowest_cny": 15.14,
+      "median_cny": 36.6,
+      "in_stock_count": 253
     },
     {
       "slug": "chatgpt-plus-half",
@@ -27,8 +27,8 @@
       "url": "https://sierra666com.com/product/chatgpt-plus-half",
       "official_price_cny": 72.0,
       "comparable_lowest_cny": 55.0,
-      "median_cny": 71.34,
-      "in_stock_count": 99
+      "median_cny": 71.28,
+      "in_stock_count": 100
     },
     {
       "slug": "chatgpt-plus",
@@ -38,8 +38,8 @@
       "url": "https://sierra666com.com/product/chatgpt-plus",
       "official_price_cny": 145.0,
       "comparable_lowest_cny": 45.0,
-      "median_cny": 127.1,
-      "in_stock_count": 997
+      "median_cny": 128.8,
+      "in_stock_count": 1011
     },
     {
       "slug": "chatgpt-plus-account",
@@ -48,9 +48,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/chatgpt-plus-account",
       "official_price_cny": 145.0,
-      "comparable_lowest_cny": 25.5,
-      "median_cny": 73.75,
-      "in_stock_count": 658
+      "comparable_lowest_cny": 25.2,
+      "median_cny": 72.5,
+      "in_stock_count": 665
     },
     {
       "slug": "chatgpt-team",
@@ -59,9 +59,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/chatgpt-team",
       "official_price_cny": 180.0,
-      "comparable_lowest_cny": 41.3,
-      "median_cny": 150.0,
-      "in_stock_count": 270
+      "comparable_lowest_cny": 38.85,
+      "median_cny": 137.5,
+      "in_stock_count": 263
     },
     {
       "slug": "chatgpt-pro-100",
@@ -70,9 +70,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/chatgpt-pro-100",
       "official_price_cny": 725.0,
-      "comparable_lowest_cny": 578.0,
-      "median_cny": 677.42,
-      "in_stock_count": 760
+      "comparable_lowest_cny": 579.99,
+      "median_cny": 680.0,
+      "in_stock_count": 752
     },
     {
       "slug": "chatgpt-pro-100-account",
@@ -81,9 +81,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/chatgpt-pro-100-account",
       "official_price_cny": 725.0,
-      "comparable_lowest_cny": 504.0,
-      "median_cny": 670.0,
-      "in_stock_count": 47
+      "comparable_lowest_cny": 334.88,
+      "median_cny": 665.0,
+      "in_stock_count": 55
     },
     {
       "slug": "chatgpt-pro",
@@ -93,8 +93,8 @@
       "url": "https://sierra666com.com/product/chatgpt-pro",
       "official_price_cny": 1450.0,
       "comparable_lowest_cny": 429.0,
-      "median_cny": 1166.0,
-      "in_stock_count": 663
+      "median_cny": 1181.3,
+      "in_stock_count": 661
     },
     {
       "slug": "chatgpt-pro-account",
@@ -103,9 +103,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/chatgpt-pro-account",
       "official_price_cny": 1450.0,
-      "comparable_lowest_cny": 414.4,
-      "median_cny": 1112.65,
-      "in_stock_count": 53
+      "comparable_lowest_cny": 392.0,
+      "median_cny": 1118.0,
+      "in_stock_count": 58
     },
     {
       "slug": "chatgpt-pro-500",
@@ -114,9 +114,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/chatgpt-pro-500",
       "official_price_cny": 3625.0,
-      "comparable_lowest_cny": 1188.0,
-      "median_cny": 3246.1,
-      "in_stock_count": 347
+      "comparable_lowest_cny": 1155.6,
+      "median_cny": 3246.8,
+      "in_stock_count": 338
     },
     {
       "slug": "openai-codex",
@@ -125,9 +125,9 @@
       "category": "coding",
       "url": "https://sierra666com.com/product/openai-codex",
       "official_price_cny": 145.0,
-      "comparable_lowest_cny": 62.5,
-      "median_cny": 274.99,
-      "in_stock_count": 716
+      "comparable_lowest_cny": 65.5,
+      "median_cny": 275.0,
+      "in_stock_count": 689
     },
     {
       "slug": "chatgpt-free",
@@ -136,9 +136,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/chatgpt-free",
       "official_price_cny": 5.0,
-      "comparable_lowest_cny": 0.74,
+      "comparable_lowest_cny": 0.8,
       "median_cny": 2.5,
-      "in_stock_count": 241
+      "in_stock_count": 220
     },
     {
       "slug": "codex-free",
@@ -147,9 +147,9 @@
       "category": "coding",
       "url": "https://sierra666com.com/product/codex-free",
       "official_price_cny": null,
-      "comparable_lowest_cny": 0.45,
-      "median_cny": 1.25,
-      "in_stock_count": 81
+      "comparable_lowest_cny": 0.38,
+      "median_cny": 1.18,
+      "in_stock_count": 83
     },
     {
       "slug": "ai-free-eligibility",
@@ -159,8 +159,8 @@
       "url": "https://sierra666com.com/product/ai-free-eligibility",
       "official_price_cny": null,
       "comparable_lowest_cny": 2.0,
-      "median_cny": 3.24,
-      "in_stock_count": 11
+      "median_cny": 3.11,
+      "in_stock_count": 10
     },
     {
       "slug": "claude-pro",
@@ -171,7 +171,7 @@
       "official_price_cny": 145.0,
       "comparable_lowest_cny": 135.0,
       "median_cny": 161.0,
-      "in_stock_count": 99
+      "in_stock_count": 103
     },
     {
       "slug": "claude-pro-account",
@@ -182,7 +182,7 @@
       "official_price_cny": 145.0,
       "comparable_lowest_cny": 152.0,
       "median_cny": 325.0,
-      "in_stock_count": 239
+      "in_stock_count": 245
     },
     {
       "slug": "claude-max",
@@ -192,8 +192,8 @@
       "url": "https://sierra666com.com/product/claude-max",
       "official_price_cny": 725.0,
       "comparable_lowest_cny": 720.0,
-      "median_cny": 987.5,
-      "in_stock_count": 126
+      "median_cny": 990.0,
+      "in_stock_count": 135
     },
     {
       "slug": "claude-max-account",
@@ -204,7 +204,7 @@
       "official_price_cny": 725.0,
       "comparable_lowest_cny": 1200.0,
       "median_cny": 2200.0,
-      "in_stock_count": 51
+      "in_stock_count": 58
     },
     {
       "slug": "claude-team-kyc",
@@ -214,8 +214,8 @@
       "url": "https://sierra666com.com/product/claude-team-kyc",
       "official_price_cny": 218.0,
       "comparable_lowest_cny": 2.0,
-      "median_cny": 6.42,
-      "in_stock_count": 252
+      "median_cny": 7.0,
+      "in_stock_count": 250
     },
     {
       "slug": "gemini-antigravity-verify",
@@ -235,9 +235,9 @@
       "category": "coding",
       "url": "https://sierra666com.com/product/gemini-antigravity-ultra",
       "official_price_cny": 1810.0,
-      "comparable_lowest_cny": 246.4,
-      "median_cny": 792.0,
-      "in_stock_count": 64
+      "comparable_lowest_cny": 235.2,
+      "median_cny": 789.99,
+      "in_stock_count": 69
     },
     {
       "slug": "gemini-antigravity-pro",
@@ -247,8 +247,8 @@
       "url": "https://sierra666com.com/product/gemini-antigravity-pro",
       "official_price_cny": 145.0,
       "comparable_lowest_cny": 40.0,
-      "median_cny": 117.8,
-      "in_stock_count": 228
+      "median_cny": 117.0,
+      "in_stock_count": 247
     },
     {
       "slug": "gemini-student",
@@ -258,8 +258,8 @@
       "url": "https://sierra666com.com/product/gemini-student",
       "official_price_cny": 145.0,
       "comparable_lowest_cny": 50.0,
-      "median_cny": 74.65,
-      "in_stock_count": 50
+      "median_cny": 73.04,
+      "in_stock_count": 48
     },
     {
       "slug": "gemini-family",
@@ -268,9 +268,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/gemini-family",
       "official_price_cny": 36.0,
-      "comparable_lowest_cny": 19.43,
-      "median_cny": 23.13,
-      "in_stock_count": 14
+      "comparable_lowest_cny": 495.0,
+      "median_cny": 499.5,
+      "in_stock_count": 7
     },
     {
       "slug": "gemini-plus",
@@ -279,9 +279,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/gemini-plus",
       "official_price_cny": 58.0,
-      "comparable_lowest_cny": 11.0,
-      "median_cny": 27.5,
-      "in_stock_count": 44
+      "comparable_lowest_cny": 9.0,
+      "median_cny": 23.75,
+      "in_stock_count": 55
     },
     {
       "slug": "gemini-pro",
@@ -291,8 +291,8 @@
       "url": "https://sierra666com.com/product/gemini-pro",
       "official_price_cny": 145.0,
       "comparable_lowest_cny": 97.0,
-      "median_cny": 122.91,
-      "in_stock_count": 320
+      "median_cny": 123.88,
+      "in_stock_count": 298
     },
     {
       "slug": "gemini-pro-account",
@@ -302,8 +302,8 @@
       "url": "https://sierra666com.com/product/gemini-pro-account",
       "official_price_cny": 145.0,
       "comparable_lowest_cny": 17.6,
-      "median_cny": 59.42,
-      "in_stock_count": 189
+      "median_cny": 54.9,
+      "in_stock_count": 186
     },
     {
       "slug": "gemini-ultra",
@@ -313,8 +313,8 @@
       "url": "https://sierra666com.com/product/gemini-ultra",
       "official_price_cny": 1810.0,
       "comparable_lowest_cny": 500.0,
-      "median_cny": 884.38,
-      "in_stock_count": 342
+      "median_cny": 900.0,
+      "in_stock_count": 333
     },
     {
       "slug": "gemini-ultra-account",
@@ -324,8 +324,8 @@
       "url": "https://sierra666com.com/product/gemini-ultra-account",
       "official_price_cny": 1810.0,
       "comparable_lowest_cny": 291.2,
-      "median_cny": 817.6,
-      "in_stock_count": 77
+      "median_cny": 815.8,
+      "in_stock_count": 79
     },
     {
       "slug": "gemini-antigravity",
@@ -335,8 +335,8 @@
       "url": "https://sierra666com.com/product/gemini-antigravity",
       "official_price_cny": 72.5,
       "comparable_lowest_cny": 14.3,
-      "median_cny": 33.0,
-      "in_stock_count": 158
+      "median_cny": 35.07,
+      "in_stock_count": 162
     },
     {
       "slug": "supergrok",
@@ -345,9 +345,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/supergrok",
       "official_price_cny": 218.0,
-      "comparable_lowest_cny": 76.8,
-      "median_cny": 610.5,
-      "in_stock_count": 371
+      "comparable_lowest_cny": 77.5,
+      "median_cny": 613.8,
+      "in_stock_count": 381
     },
     {
       "slug": "grok-heavy",
@@ -356,9 +356,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/grok-heavy",
       "official_price_cny": 2175.0,
-      "comparable_lowest_cny": 638.0,
-      "median_cny": 942.5,
-      "in_stock_count": 13
+      "comparable_lowest_cny": 403.2,
+      "median_cny": 880.0,
+      "in_stock_count": 16
     },
     {
       "slug": "muse-boost",
@@ -367,9 +367,9 @@
       "category": "coding",
       "url": "https://sierra666com.com/product/muse-boost",
       "official_price_cny": null,
-      "comparable_lowest_cny": 0.46,
-      "median_cny": 3.85,
-      "in_stock_count": 415
+      "comparable_lowest_cny": 0.48,
+      "median_cny": 4.12,
+      "in_stock_count": 429
     },
     {
       "slug": "muse-account",
@@ -389,9 +389,9 @@
       "category": "coding",
       "url": "https://sierra666com.com/product/cursor-pro",
       "official_price_cny": 145.0,
-      "comparable_lowest_cny": 72.8,
-      "median_cny": 168.0,
-      "in_stock_count": 24
+      "comparable_lowest_cny": 49.9,
+      "median_cny": 166.5,
+      "in_stock_count": 25
     },
     {
       "slug": "cursor-ultra",
@@ -402,7 +402,7 @@
       "official_price_cny": 435.0,
       "comparable_lowest_cny": 437.5,
       "median_cny": 1221.0,
-      "in_stock_count": 17
+      "in_stock_count": 18
     },
     {
       "slug": "windsurf-pro",
@@ -413,7 +413,7 @@
       "official_price_cny": 109.0,
       "comparable_lowest_cny": 104.5,
       "median_cny": 203.5,
-      "in_stock_count": 58
+      "in_stock_count": 60
     },
     {
       "slug": "muse-300b",
@@ -422,9 +422,9 @@
       "category": "coding",
       "url": "https://sierra666com.com/product/muse-300b",
       "official_price_cny": null,
-      "comparable_lowest_cny": 11.0,
-      "median_cny": 29.99,
-      "in_stock_count": 189
+      "comparable_lowest_cny": 9.75,
+      "median_cny": 28.77,
+      "in_stock_count": 233
     },
     {
       "slug": "github-copilot",
@@ -433,9 +433,9 @@
       "category": "coding",
       "url": "https://sierra666com.com/product/github-copilot",
       "official_price_cny": 72.5,
-      "comparable_lowest_cny": 300.0,
-      "median_cny": 695.0,
-      "in_stock_count": 71
+      "comparable_lowest_cny": 74.62,
+      "median_cny": 650.0,
+      "in_stock_count": 75
     },
     {
       "slug": "cn-ai-models",
@@ -444,9 +444,9 @@
       "category": "chat",
       "url": "https://sierra666com.com/product/cn-ai-models",
       "official_price_cny": null,
-      "comparable_lowest_cny": 4.21,
-      "median_cny": 55.64,
-      "in_stock_count": 21
+      "comparable_lowest_cny": 9.9,
+      "median_cny": 58.55,
+      "in_stock_count": 23
     },
     {
       "slug": "suno-pro",
@@ -456,8 +456,8 @@
       "url": "https://sierra666com.com/product/suno-pro",
       "official_price_cny": 72.5,
       "comparable_lowest_cny": 30.0,
-      "median_cny": 124.0,
-      "in_stock_count": 12
+      "median_cny": 168.0,
+      "in_stock_count": 13
     },
     {
       "slug": "ai-video-pro",
@@ -468,7 +468,7 @@
       "official_price_cny": 145.0,
       "comparable_lowest_cny": 173.0,
       "median_cny": 517.42,
-      "in_stock_count": 165
+      "in_stock_count": 178
     },
     {
       "slug": "email-gmail",
@@ -477,9 +477,9 @@
       "category": "email",
       "url": "https://sierra666com.com/product/email-gmail",
       "official_price_cny": 5.0,
-      "comparable_lowest_cny": 5.88,
-      "median_cny": 19.75,
-      "in_stock_count": 634
+      "comparable_lowest_cny": 6.25,
+      "median_cny": 19.52,
+      "in_stock_count": 648
     },
     {
       "slug": "email-outlook",
@@ -489,8 +489,8 @@
       "url": "https://sierra666com.com/product/email-outlook",
       "official_price_cny": 2.0,
       "comparable_lowest_cny": 1.25,
-      "median_cny": 18.11,
-      "in_stock_count": 661
+      "median_cny": 17.71,
+      "in_stock_count": 684
     },
     {
       "slug": "email-edu-other",
@@ -500,8 +500,8 @@
       "url": "https://sierra666com.com/product/email-edu-other",
       "official_price_cny": 15.0,
       "comparable_lowest_cny": 0.12,
-      "median_cny": 0.55,
-      "in_stock_count": 128
+      "median_cny": 0.81,
+      "in_stock_count": 140
     },
     {
       "slug": "apple-id-store",
@@ -510,9 +510,9 @@
       "category": "accounts",
       "url": "https://sierra666com.com/product/apple-id-store",
       "official_price_cny": 20.0,
-      "comparable_lowest_cny": 50.0,
+      "comparable_lowest_cny": 8.88,
       "median_cny": 89.9,
-      "in_stock_count": 78
+      "in_stock_count": 118
     },
     {
       "slug": "telegram-accounts",
@@ -521,9 +521,9 @@
       "category": "accounts",
       "url": "https://sierra666com.com/product/telegram-accounts",
       "official_price_cny": 15.0,
-      "comparable_lowest_cny": 4.99,
-      "median_cny": 27.75,
-      "in_stock_count": 47
+      "comparable_lowest_cny": 2.99,
+      "median_cny": 8.56,
+      "in_stock_count": 59
     },
     {
       "slug": "telegram-premium",
@@ -532,9 +532,9 @@
       "category": "accounts",
       "url": "https://sierra666com.com/product/telegram-premium",
       "official_price_cny": 88.0,
-      "comparable_lowest_cny": 680.0,
-      "median_cny": 818.75,
-      "in_stock_count": 7
+      "comparable_lowest_cny": 595.0,
+      "median_cny": 700.25,
+      "in_stock_count": 14
     },
     {
       "slug": "social-x",
@@ -544,8 +544,8 @@
       "url": "https://sierra666com.com/product/social-x",
       "official_price_cny": 15.0,
       "comparable_lowest_cny": 482.3,
-      "median_cny": 1020.0,
-      "in_stock_count": 69
+      "median_cny": 1042.67,
+      "in_stock_count": 77
     },
     {
       "slug": "social-accounts",
@@ -554,9 +554,9 @@
       "category": "accounts",
       "url": "https://sierra666com.com/product/social-accounts",
       "official_price_cny": 15.0,
-      "comparable_lowest_cny": 30.31,
-      "median_cny": 128.04,
-      "in_stock_count": 861
+      "comparable_lowest_cny": 31.89,
+      "median_cny": 131.79,
+      "in_stock_count": 854
     },
     {
       "slug": "google-voice-sms",
@@ -565,9 +565,9 @@
       "category": "sms",
       "url": "https://sierra666com.com/product/google-voice-sms",
       "official_price_cny": 15.0,
-      "comparable_lowest_cny": 2.63,
-      "median_cny": 18.05,
-      "in_stock_count": 413
+      "comparable_lowest_cny": 2.6,
+      "median_cny": 16.38,
+      "in_stock_count": 415
     },
     {
       "slug": "virtual-card",
@@ -577,8 +577,8 @@
       "url": "https://sierra666com.com/product/virtual-card",
       "official_price_cny": 36.0,
       "comparable_lowest_cny": 36.6,
-      "median_cny": 109.0,
-      "in_stock_count": 75
+      "median_cny": 105.0,
+      "in_stock_count": 73
     },
     {
       "slug": "proxy-dynamic-traffic",
@@ -588,8 +588,8 @@
       "url": "https://sierra666com.com/product/proxy-dynamic-traffic",
       "official_price_cny": null,
       "comparable_lowest_cny": 18.11,
-      "median_cny": 36.88,
-      "in_stock_count": 42
+      "median_cny": 36.64,
+      "in_stock_count": 41
     },
     {
       "slug": "proxy-static-isp",
@@ -598,9 +598,9 @@
       "category": "proxy",
       "url": "https://sierra666com.com/product/proxy-static-isp",
       "official_price_cny": null,
-      "comparable_lowest_cny": 20.0,
-      "median_cny": 61.25,
-      "in_stock_count": 22
+      "comparable_lowest_cny": 28.75,
+      "median_cny": 120.0,
+      "in_stock_count": 35
     },
     {
       "slug": "perplexity-pro",
@@ -610,8 +610,8 @@
       "url": "https://sierra666com.com/product/perplexity-pro",
       "official_price_cny": 145.0,
       "comparable_lowest_cny": 152.89,
-      "median_cny": 300.0,
-      "in_stock_count": 7
+      "median_cny": 250.8,
+      "in_stock_count": 8
     },
     {
       "slug": "notion-ai",
@@ -621,7 +621,7 @@
       "url": "https://sierra666com.com/product/notion-ai",
       "official_price_cny": 72.5,
       "comparable_lowest_cny": 5.4,
-      "median_cny": 6.68,
+      "median_cny": 6.93,
       "in_stock_count": 62
     },
     {
@@ -631,7 +631,7 @@
       "category": "apps",
       "url": "https://sierra666com.com/product/software-vip",
       "official_price_cny": 72.5,
-      "comparable_lowest_cny": 2.08,
+      "comparable_lowest_cny": 2.06,
       "median_cny": 3.13,
       "in_stock_count": 67
     },
@@ -642,7 +642,7 @@
       "category": "apps",
       "url": "https://sierra666com.com/product/capcut-vip",
       "official_price_cny": null,
-      "comparable_lowest_cny": 5.92,
+      "comparable_lowest_cny": 6.72,
       "median_cny": 17.25,
       "in_stock_count": 63
     },
@@ -655,7 +655,7 @@
       "official_price_cny": 36.0,
       "comparable_lowest_cny": 55.0,
       "median_cny": 88.0,
-      "in_stock_count": 31
+      "in_stock_count": 30
     },
     {
       "slug": "ai-api-credits",
@@ -664,9 +664,9 @@
       "category": "api",
       "url": "https://sierra666com.com/product/ai-api-credits",
       "official_price_cny": 72.5,
-      "comparable_lowest_cny": 10.63,
-      "median_cny": 50.0,
-      "in_stock_count": 89
+      "comparable_lowest_cny": 10.0,
+      "median_cny": 49.5,
+      "in_stock_count": 83
     },
     {
       "slug": "proxy-ip-vps",
@@ -687,8 +687,8 @@
       "url": "https://sierra666com.com/product/auto-threads",
       "official_price_cny": null,
       "comparable_lowest_cny": 2.49,
-      "median_cny": 7.52,
-      "in_stock_count": 25
+      "median_cny": 6.76,
+      "in_stock_count": 26
     },
     {
       "slug": "auto-twitch",
@@ -698,8 +698,8 @@
       "url": "https://sierra666com.com/product/auto-twitch",
       "official_price_cny": null,
       "comparable_lowest_cny": 0.53,
-      "median_cny": 0.94,
-      "in_stock_count": 6
+      "median_cny": 1.77,
+      "in_stock_count": 5
     },
     {
       "slug": "auto-gfree",
@@ -710,7 +710,7 @@
       "official_price_cny": null,
       "comparable_lowest_cny": 0.02,
       "median_cny": 0.03,
-      "in_stock_count": 2
+      "in_stock_count": 6
     },
     {
       "slug": "auto-singtel",
@@ -730,9 +730,9 @@
       "category": "tools",
       "url": "https://sierra666com.com/product/auto-pro20x",
       "official_price_cny": null,
-      "comparable_lowest_cny": 1035.0,
+      "comparable_lowest_cny": 660.0,
       "median_cny": 1035.0,
-      "in_stock_count": 1
+      "in_stock_count": 3
     },
     {
       "slug": "auto-pop3",
@@ -752,9 +752,9 @@
       "category": "tools",
       "url": "https://sierra666com.com/product/auto-elevenlabs",
       "official_price_cny": null,
-      "comparable_lowest_cny": 36.21,
+      "comparable_lowest_cny": 31.49,
       "median_cny": 57.98,
-      "in_stock_count": 13
+      "in_stock_count": 17
     },
     {
       "slug": "auto-pro200",
@@ -819,7 +819,7 @@
       "url": "https://sierra666com.com/product/auto-pro100",
       "official_price_cny": null,
       "comparable_lowest_cny": 595.98,
-      "median_cny": 657.5,
+      "median_cny": 660.75,
       "in_stock_count": 16
     },
     {
@@ -884,9 +884,9 @@
       "category": "tools",
       "url": "https://sierra666com.com/product/auto-pro5x",
       "official_price_cny": null,
-      "comparable_lowest_cny": 570.0,
-      "median_cny": 783.75,
-      "in_stock_count": 5
+      "comparable_lowest_cny": 580.0,
+      "median_cny": 766.25,
+      "in_stock_count": 6
     },
     {
       "slug": "auto-hachi",
@@ -906,9 +906,9 @@
       "category": "tools",
       "url": "https://sierra666com.com/product/auto-pro50x",
       "official_price_cny": null,
-      "comparable_lowest_cny": 3737.5,
+      "comparable_lowest_cny": 3712.5,
       "median_cny": 3737.5,
-      "in_stock_count": 8
+      "in_stock_count": 10
     }
   ],
   "transit_model_count": 224
